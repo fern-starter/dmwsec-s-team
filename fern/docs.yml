@@ -2,6 +2,7 @@
 
 instances:
   - url: dmwseccyberscan.docs.buildwithfern.com
+    custom-domain: docs.myproject.com
     edit-this-page:
       github:
         owner: fern-starter
