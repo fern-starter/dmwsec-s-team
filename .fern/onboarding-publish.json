@@ -1,0 +1,10 @@
+{
+  "desiredContentHash": "a4857686de01daab75b175ed54e7dbe59a20c3a4abeb3fd6978f5ad745444528",
+  "docsUrl": "https://dmwseccyberscan.docs.buildwithfern.com",
+  "starter": {
+    "repoOwner": "fern-api",
+    "repoName": "docs-starter-internal",
+    "commitSha": "f36776f9b239a11b416713f8d44be63d0f4e0232",
+    "label": "2026-04-25-manual-starter-sha-bump"
+  }
+}

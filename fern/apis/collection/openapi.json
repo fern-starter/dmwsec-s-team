@@ -1,0 +1,109 @@
+{
+  "info": {
+    "title": "My Collection",
+    "version": "1.0.0",
+    "description": "### Welcome to Postman! This is your first collection. \n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests\n• Test your API in real-world scenarios\n• Document and share your requests\n\nUpdate the name and overview whenever you’re ready to make it yours.\n\n[Learn more about Postman Collections.](https://learning.postman.com/docs/collections/collections-overview/)"
+  },
+  "paths": {
+    "/": {
+      "get": {
+        "summary": "New Request",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "get",
+        "x-fern-sdk-method-name": "New Request"
+      }
+    },
+    "/get": {
+      "get": {
+        "summary": "Get data",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "description": "This is a GET request and it is used to \"get\" data from an endpoint. There is no request body for a GET request, but you can use query parameters to help specify the resource you want data on (e.g., in this request, we have `id=1`).\n\nA successful GET response will have a `200 OK` status, and should include some kind of response body - for example, HTML web content or JSON data.",
+        "operationId": "getGet",
+        "x-fern-sdk-method-name": "Get data"
+      }
+    },
+    "/post": {
+      "post": {
+        "summary": "Post data",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "description": "This is a POST request, submitting data to an API via the request body. This request submits JSON data, and the data is reflected in the response.\n\nA successful POST request typically returns a `200 OK` or `201 Created` response code.",
+        "operationId": "postPost",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "name"
+                ],
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "name": "Add your name in the body"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "Post data"
+      }
+    },
+    "/scan": {
+      "post": {
+        "summary": "https://12b584df-8a82-4349-9ff3-d569109e2c95.mock.pstmn.io/scan",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "postScan",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "url"
+                ],
+                "properties": {
+                  "url": {
+                    "type": "string",
+                    "format": "uri"
+                  }
+                }
+              },
+              "example": {
+                "url": "https://example.com"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "https://12b584df-8a82-4349-9ff3-d569109e2c95.mock.pstmn.io/scan"
+      }
+    }
+  },
+  "openapi": "3.1.0",
+  "servers": [
+    {
+      "url": "https://postman-echo.com"
+    },
+    {
+      "url": "https://12b584df-8a82-4349-9ff3-d569109e2c95.mock.pstmn.io"
+    }
+  ]
+}
